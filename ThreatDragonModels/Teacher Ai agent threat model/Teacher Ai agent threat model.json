@@ -1,0 +1,21 @@
+{
+  "version": "2.6.2",
+  "release_version": "",
+  "released_at": "2026-12-31",
+  "summary": {
+    "title": "Teacher Ai agent threat model",
+    "owner": "devanshi",
+    "description": "**Teacher AI Agent** is an AI-powered educational assistant designed to enhance the teaching and learning experience through intelligent automation and personalized academic support. The platform leverages artificial intelligence and natural language processing to create an interactive learning environment where users can engage with an intelligent virtual teaching assistant for academic assistance, concept explanations, doubt resolution, and educational guidance. By utilizing AI-driven conversational capabilities, the system aims to simplify complex topics, provide context-aware responses, and make learning more accessible, engaging, and efficient. It acts as a virtual teaching companion that can assist with academic queries, reduce repetitive teaching efforts, and support self-paced learning. The project explores the potential of AI agents in modern education by bringing intelligent assistance, conversational interaction, and personalized learning support into a unified platform, with the broader objective of making quality educational guidance more accessible and improving the overall learning experience.",
+    "id": 0
+  },
+  "detail": {
+    "configuration": {
+      "renderMarkdown": true
+    },
+    "contributors": [],
+    "diagrams": [],
+    "diagramTop": 0,
+    "reviewer": "devanshi",
+    "threatTop": 0
+  }
+}
